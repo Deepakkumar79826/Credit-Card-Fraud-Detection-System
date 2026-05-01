@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.env/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large/raw data
+*.zip
+*.rar
+*.7z
+
+# Generated artifacts
+models/*.pkl
+models/*.joblib
+outputs/*.png
+outputs/*.csv
+outputs/*.txt
+!models/.gitkeep
+!outputs/.gitkeep
+!data/.gitkeep
+!images/.gitkeep

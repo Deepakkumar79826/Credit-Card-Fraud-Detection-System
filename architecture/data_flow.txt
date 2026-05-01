@@ -1,0 +1,45 @@
++-------------------------+
+| Transaction Dataset     |
+| Time, Amount, V1-V28    |
++------------+------------+
+             |
+             v
++-------------------------+
+| Data Cleaning           |
+| nulls, duplicates       |
++------------+------------+
+             |
+             v
++-------------------------+
+| EDA                     |
+| class distribution      |
+| amount distribution     |
+| correlation heatmap     |
++------------+------------+
+             |
+             v
++-------------------------+
+| Train/Test Split        |
++------------+------------+
+             |
+             v
++-------------------------+
+| Pipeline                |
+| StandardScaler          |
+| SMOTE                   |
+| RandomForestClassifier  |
++------------+------------+
+             |
+             v
++-------------------------+
+| Evaluation              |
+| precision, recall, F1   |
+| ROC-AUC, PR-AUC         |
+| confusion matrix        |
++------------+------------+
+             |
+             v
++-------------------------+
+| Alert Simulation        |
+| LOW/MEDIUM/HIGH risk    |
++-------------------------+
